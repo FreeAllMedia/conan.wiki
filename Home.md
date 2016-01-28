@@ -1,11 +1,15 @@
 # Table of Contents
 
 1. User Guide
-  1. Installation
-  2. Configuration
-  3. Finding / Using Plugins
-  4. AWS Lambda Plugin
-    1. Deploying Your First Lambda
-  5. AWS API Gateway Plugin
-    1. 
+  1. Overview
+  2. Installation
+  3. Configuration
+  4. Finding / Using Plugins
+  5. AWS Lambda Plugin
+    1. Overview
+    2. Deploying Your First Lambda
+    3. Versioning / Aliasing
+    4. Custom Handlers
+  6. AWS API Gateway Plugin
+    1. Deploying Your First API
 2. Developer's Guide
