@@ -13,3 +13,7 @@
   6. AWS API Gateway Plugin
     1. Deploying Your First API
 2. Developer's Guide
+  1. Overview
+  2. Plugin Components
+  3. Plugin Steps
+  4. Publishing a Conan Plugin
