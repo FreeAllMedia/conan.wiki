@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. User Guide
+1. **User Guide**
   1. Overview
   2. Installation
   3. Configuration
@@ -20,11 +20,14 @@
         1. Methods & Resources
         2. Lambda Integration
             1. Aliases
-        3. Request Mapping
+        3. Request Parameter Mapping
+            1. Paths
+            2. Headers
+            3. Query Strings
         4. Response Mapping
         5. Status Codes
         6. Response Headers (CORS/Cross-Domain Support)
-2. Developer's Guide
+2. **Developer's Guide**
   1. Overview
   2. Plugin Components
   3. Plugin Steps
