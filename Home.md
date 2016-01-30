@@ -2,24 +2,25 @@
 
 1. **User Guide**
   1. Overview
-  2. Installation
-  3. Configuration
-  4. Finding / Using Plugins
-  5. AWS Lambda Plugin
+      1. Installation
+    2. Configuration
+    3. Finding / Using Plugins
+  2. AWS Lambda Plugin
     1. Overview
     2. Deploying Your First Lambda
     3. Versioning / Aliasing
     4. Custom Handlers
     5. Including Dependencies
     6. Compiling Packages With Akiro
-  6. AWS API Gateway Plugin
+  3. AWS API Gateway Plugin
     1. Overview
+      1. Configuration
     2. APIs
     3. Stages
     4. Routes
-        1. Methods & Resources
-        2. Lambda Integration
-            1. Aliases
+      1. Methods & Resources
+      2. Lambda Integration
+          1. Aliases
         3. Request Parameter Mapping
             1. Paths
             2. Headers
