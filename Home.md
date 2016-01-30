@@ -1,18 +1,21 @@
 # Table of Contents
 
-1. **User Guide**
+1. **Conan Guide**
+  1. Installation
+  2. AWS IAM Roles & Permissions
+  3. Finding / Using Plugins
+
+2. AWS Lambda Plugin
   1. Overview
-    1. Installation
-    2. Configuration
-    3. Finding / Using Plugins
-  2. AWS Lambda Plugin
-    1. Overview
-    2. Deploying Your First Lambda
-    3. Versioning / Aliasing
-    4. Custom Handlers
-    5. Including Dependencies
-    6. Compiling Packages With Akiro
-  3. AWS API Gateway Plugin
+    1. Configuration
+  2. Deploying Lambdas
+  3. Versioning / Aliasing
+  4. Custom Handlers
+  5. Lambda Roles
+  6. Including Dependencies
+  7. Compiling Packages With Akiro
+
+3. AWS API Gateway Plugin
     1. Overview
       1. Configuration
     2. APIs
